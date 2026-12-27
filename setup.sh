@@ -12,7 +12,7 @@ say() { printf '%s\n' "$*"; }
 stop() { printf '%s\n' "$*" >&2; exit 1; }
 
 case "${1:-}" in "" | --everywhere) ;; *) sed -n '2,5p' "$0" | cut -c3-; exit 1 ;; esac
-case "$(uname -s)" in Darwin | Linux) ;; *) stop "This runs on macOS and Linux. On Windows, use WSL." ;; esac
+case "$(uname -s)" in Darwin | Linux) ;; *) stop "This runs on macOS and Linux only." ;; esac
 
 say "Installing the assistant…"
 if command -v uv >/dev/null; then

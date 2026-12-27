@@ -6,9 +6,6 @@
 
 Paste an arXiv link. Get the paper on one clean page, with a plain-words guide next to each section,<br>a worked example, an animation you can play with, and what the authors left unsaid.
 
-[![tests](https://github.com/Ansh1902396/research-vault/actions/workflows/tests.yml/badge.svg)](https://github.com/Ansh1902396/research-vault/actions/workflows/tests.yml)
-[![licence: MIT](https://img.shields.io/badge/licence-MIT-1f4ea8)](LICENSE)
-
 [Install](#install) · [Use it](#use-it) · [How it works](#how-it-works) · [What it sends and costs](#what-it-sends-and-costs)
 
 <picture>
@@ -54,7 +51,7 @@ And because it's all Markdown in a folder, it's yours: readable without the plug
 
 ## Install
 
-You need [Obsidian](https://obsidian.md) 1.8 or newer, [Claude Code](https://claude.com/claude-code), and [uv](https://docs.astral.sh/uv) (or Python 3.12 to 3.14). It's made and tested on macOS. The assistant's tests also run on Linux, but the Obsidian side hasn't been tried there. On Windows, use WSL.
+You need [Obsidian](https://obsidian.md) 1.8 or newer, [Claude Code](https://claude.com/claude-code), and [uv](https://docs.astral.sh/uv) (or Python 3.12 to 3.14). It's made and tested on macOS. It should work on Linux too, but nobody has tried it there yet. Windows isn't supported.
 
 ```bash
 git clone https://github.com/Ansh1902396/research-vault ~/Research
