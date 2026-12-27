@@ -92,16 +92,10 @@ In a Claude Code chat, the same work has names:
 
 ## How it works
 
-```mermaid
-flowchart LR
-    you([You]) --> page["Obsidian plugin<br/>pages, library, Discover"]
-    page --> claude["Claude Code<br/>no shell, no file access"]
-    page --> assistant
-    chat["Any Claude chat"] --> assistant
-    claude --> assistant["Research assistant<br/>MCP server, Python"]
-    assistant --> notes[("Your notes<br/>Markdown files")]
-    assistant --> web["arXiv · Semantic Scholar<br/>Hugging Face · blogs"]
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/images/parts-dark.svg">
+  <img src=".github/images/parts-light.svg" alt="You read in Obsidian. Obsidian and any Claude chat work through the research assistant, which keeps your notes and looks things up online" width="900">
+</picture>
 
 Four parts, each small enough to read:
 
