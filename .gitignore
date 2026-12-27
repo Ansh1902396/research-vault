@@ -1,0 +1,11 @@
+.assistant/.venv/
+.assistant/cache/
+.assistant/**/__pycache__/
+.assistant/.pytest_cache/
+.obsidian/workspace*.json
+.obsidian/cache
+.obsidian/plugins/*/data.json
+.trash/
+.DS_Store
+# PDFs can be fetched again from arXiv; delete this line to back them up too
+Files/*.pdf

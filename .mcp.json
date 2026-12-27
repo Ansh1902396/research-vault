@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "research": {
+      "command": ".assistant/.venv/bin/python",
+      "args": ["-W", "ignore", ".assistant/server.py"]
+    }
+  }
+}

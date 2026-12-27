@@ -1,0 +1,13 @@
+{
+  "attachmentFolderPath": "Files",
+  "newFileLocation": "folder",
+  "newFileFolderPath": "Inbox",
+  "showUnsupportedFiles": true,
+  "alwaysUpdateLinks": true,
+  "userIgnoreFilters": [
+    "Files/Templates/"
+  ],
+  "propertiesInDocument": "hidden",
+  "showInlineTitle": true,
+  "readableLineLength": true
+}

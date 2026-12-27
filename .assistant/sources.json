@@ -1,0 +1,54 @@
+{
+  "sections": [
+    {"name": "Trending papers", "from": "trending"},
+    {"name": "New in your topics", "from": "library", "sources": []},
+    {"name": "How companies build", "sources": [
+      {"name": "Netflix", "feed": "https://netflixtechblog.com/feed"},
+      {"name": "Meta", "feed": "https://engineering.fb.com/feed/"},
+      {"name": "Cloudflare", "feed": "https://blog.cloudflare.com/tag/engineering/rss/"},
+      {"name": "AWS Architecture", "feed": "https://aws.amazon.com/blogs/architecture/feed/"},
+      {"name": "Airbnb", "feed": "https://medium.com/feed/airbnb-engineering"},
+      {"name": "Spotify", "feed": "https://engineering.atspotify.com/feed/"},
+      {"name": "Dropbox", "feed": "https://dropbox.tech/feed"},
+      {"name": "GitHub", "feed": "https://github.blog/engineering/feed/"},
+      {"name": "Slack", "feed": "https://slack.engineering/feed/"},
+      {"name": "Pinterest", "feed": "https://medium.com/feed/pinterest-engineering"},
+      {"name": "Shopify", "feed": "https://shopify.engineering/blog.atom"},
+      {"name": "Grab", "feed": "https://engineering.grab.com/feed.xml"},
+      {"name": "Canva", "feed": "https://www.canva.dev/blog/engineering/feed.xml"},
+      {"name": "Lyft", "feed": "https://eng.lyft.com/feed"},
+      {"name": "Instacart", "feed": "https://tech.instacart.com/feed"},
+      {"name": "Datadog", "feed": "https://www.datadoghq.com/blog/engineering/index.xml"},
+      {"name": "Zalando", "feed": "https://engineering.zalando.com/atom.xml"},
+      {"name": "Booking.com", "feed": "https://medium.com/feed/booking-com-development"},
+      {"name": "Yelp", "feed": "https://engineeringblog.yelp.com/feed.xml"},
+      {"name": "PlanetScale", "feed": "https://planetscale.com/blog/feed.atom"},
+      {"name": "Fly.io", "feed": "https://fly.io/blog/feed.xml"}
+    ]},
+    {"name": "AI labs", "sources": [
+      {"name": "OpenAI", "feed": "https://openai.com/news/rss.xml"},
+      {"name": "Google DeepMind", "feed": "https://deepmind.google/blog/rss.xml"},
+      {"name": "Google Research", "feed": "https://research.google/blog/rss/"},
+      {"name": "Microsoft Research", "feed": "https://www.microsoft.com/en-us/research/feed/"},
+      {"name": "Apple Machine Learning", "feed": "https://machinelearning.apple.com/rss.xml"},
+      {"name": "Amazon Science", "feed": "https://www.amazon.science/index.rss"},
+      {"name": "NVIDIA", "feed": "https://developer.nvidia.com/blog/feed"},
+      {"name": "Hugging Face", "feed": "https://huggingface.co/blog/feed.xml"},
+      {"name": "Mistral", "feed": "https://mistral.ai/rss.xml"},
+      {"name": "Allen AI", "feed": "https://allenai.org/rss.xml"},
+      {"name": "PyTorch", "feed": "https://pytorch.org/feed/"},
+      {"name": "vLLM", "feed": "https://vllm.ai/blog/rss.xml"}
+    ]},
+    {"name": "Good explainers", "sources": [
+      {"name": "Lilian Weng", "feed": "https://lilianweng.github.io/index.xml"},
+      {"name": "Sebastian Raschka", "feed": "https://magazine.sebastianraschka.com/feed"},
+      {"name": "Interconnects", "feed": "https://www.interconnects.ai/feed"},
+      {"name": "Simon Willison", "feed": "https://simonwillison.net/atom/entries/"},
+      {"name": "Eugene Yan", "feed": "https://eugeneyan.com/rss/"},
+      {"name": "ByteByteGo", "feed": "https://blog.bytebytego.com/feed"},
+      {"name": "Marc Brooker", "feed": "https://brooker.co.za/blog/rss.xml"},
+      {"name": "Murat Demirbas", "feed": "https://muratbuffalo.blogspot.com/feeds/posts/default"},
+      {"name": "BAIR", "feed": "https://bair.berkeley.edu/blog/feed.xml"}
+    ]}
+  ]
+}

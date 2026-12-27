@@ -1,0 +1,67 @@
+filters:
+  and:
+    - file.ext == "md"
+properties:
+  one_line:
+    displayName: In one line
+  recall_due:
+    displayName: Recall due
+views:
+  - type: table
+    name: All papers
+    filters:
+      and:
+        - file.inFolder("Papers")
+    groupBy:
+      property: note.topic
+      direction: ASC
+    order:
+      - file.name
+      - one_line
+      - year
+      - status
+      - concepts
+      - added
+  - type: table
+    name: To read
+    filters:
+      and:
+        - file.inFolder("Papers")
+        - 'status == "new"'
+    order:
+      - file.name
+      - year
+      - added
+  - type: table
+    name: Recall due
+    filters:
+      and:
+        - file.inFolder("Papers")
+        - 'status != "new"'
+        - recall_due <= today()
+    order:
+      - file.name
+      - one_line
+      - recall_due
+  - type: table
+    name: Concepts
+    filters:
+      and:
+        - file.inFolder("Concepts")
+    groupBy:
+      property: note.topic
+      direction: ASC
+    order:
+      - file.name
+      - one_line
+      - file.backlinks
+  - type: table
+    name: Builds
+    filters:
+      and:
+        - file.inFolder("Builds")
+    order:
+      - file.name
+      - one_line
+      - status
+      - papers

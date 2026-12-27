@@ -1,0 +1,75 @@
+/* A quiet frame for reading: paper, ink, and one blue. */
+body {
+  --font-interface-theme: -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, sans-serif;
+  --font-text-theme: ui-serif, "New York", "Iowan Old Style", Charter, Georgia, serif;
+  --font-monospace-theme: ui-monospace, "SF Mono", Menlo, monospace;
+  --font-text-size: 17px;
+  --line-height-normal: 1.62;
+  --file-line-width: 700px;
+  --h1-size: 2.1em; --h2-size: 1.5em; --h3-size: 1.22em; --h4-size: 1.05em;
+  --h1-weight: 500; --h2-weight: 500; --h3-weight: 500; --h4-weight: 600;
+  --h1-letter-spacing: -.02em; --h2-letter-spacing: -.012em;
+  --inline-title-size: 2.4em; --inline-title-weight: 500;
+  --radius-s: 6px; --radius-m: 9px; --radius-l: 14px; --radius-xl: 18px;
+  --tab-radius-active: 8px; --tab-curve: 0px; --tab-outline-width: 0px;
+  --header-height: 44px;
+  --icon-stroke: 1.75px; --icon-s-stroke-width: 1.75px; --icon-m-stroke-width: 1.75px;
+  --link-decoration-thickness: 1px; --link-external-decoration: underline;
+  --callout-padding: 14px 18px; --callout-radius: 12px;
+  --table-border-width: 1px; --table-header-weight: 500;
+  --scrollbar-width: 10px;
+}
+.theme-light {
+  color-scheme: light;
+  --accent-h: 213; --accent-s: 72%; --accent-l: 40%;
+  --background-primary: #fefefd; --background-primary-alt: #f7f7f5;
+  --background-secondary: #f5f5f3; --background-secondary-alt: #f5f5f3;
+  --background-modifier-border: #e4e4e0; --background-modifier-border-hover: #d2d2cd; --background-modifier-border-focus: #b9b9b3;
+  --background-modifier-hover: #ebebe8; --background-modifier-active-hover: #e6e6e2;
+  --text-normal: #1b1b1a; --text-muted: #5f5f5a; --text-faint: #84847d;
+  --text-accent: #1c5fb0; --text-accent-hover: #124a90;
+  --interactive-normal: #f1f1ee; --interactive-hover: #e8e8e4;
+  --text-highlight-bg: rgb(244 193 61 / .42); --text-selection: rgb(28 95 176 / .17);
+}
+.theme-dark {
+  color-scheme: dark;
+  --accent-h: 211; --accent-s: 78%; --accent-l: 66%;
+  --background-primary: #1c1c1b; --background-primary-alt: #222221;
+  --background-secondary: #232322; --background-secondary-alt: #181817;
+  --background-modifier-border: #343432; --background-modifier-border-hover: #454542; --background-modifier-border-focus: #5a5a56;
+  --background-modifier-hover: #2d2d2b; --background-modifier-active-hover: #333331;
+  --text-normal: #eaeae6; --text-muted: #aaaaa3; --text-faint: #83837c;
+  --text-accent: #82b6f3; --text-accent-hover: #a9cdf8;
+  --interactive-normal: #2b2b29; --interactive-hover: #353533;
+  --text-highlight-bg: rgb(244 193 61 / .3); --text-selection: rgb(130 182 243 / .26);
+}
+.theme-light, .theme-dark {
+  --titlebar-background: var(--r-side); --titlebar-background-focused: var(--r-side);
+  --tab-container-background: var(--r-side); --ribbon-background: var(--r-side); --ribbon-background-collapsed: var(--r-side);
+  --tab-background-active: var(--background-primary); --tab-outline-color: transparent;
+  --divider-color: var(--background-modifier-border); --titlebar-border-color: transparent;
+  --inline-title-font: var(--font-text); --h1-font: var(--font-text); --h2-font: var(--font-text); --h3-font: var(--font-text); --h4-font: var(--font-text);
+  --nav-item-color: var(--text-muted); --nav-item-size: 13.5px;
+  --nav-item-background-active: var(--background-modifier-hover); --nav-item-color-active: var(--text-normal); --nav-item-weight-active: 500;
+  --link-color: var(--text-accent); --bold-weight: 600;
+  --icon-color: var(--text-faint); --icon-color-hover: var(--text-normal); --icon-color-active: var(--text-normal);
+}
+.theme-light { --r-side: #f5f5f3; --scrollbar-thumb-bg: rgb(0 0 0 / .13); --scrollbar-active-thumb-bg: rgb(0 0 0 / .26); }
+.theme-dark { --r-side: #171716; --scrollbar-thumb-bg: rgb(255 255 255 / .13); --scrollbar-active-thumb-bg: rgb(255 255 255 / .26); }
+
+/* sidebars sit back, the page comes forward */
+.workspace-split.mod-left-split .workspace-leaf-content, .workspace-split.mod-right-split .workspace-leaf-content,
+.workspace-split.mod-left-split .view-content, .workspace-split.mod-right-split .view-content,
+.workspace-split.mod-left-split .workspace-tabs, .workspace-split.mod-right-split .workspace-tabs, .workspace-split.mod-left-split .workspace-sidedock-vault-profile { background: var(--r-side); }
+.workspace-tab-header-container { border-bottom: 0; }
+.mod-root .workspace-tab-header-container { background: var(--r-side); }
+.mod-root .workspace-tab-header.is-active { box-shadow: none; }
+.mod-root .workspace-tab-header.is-active::before, .mod-root .workspace-tab-header.is-active::after { display: none; }
+.mod-root .workspace-tab-header-inner-title { font-size: 13px; }
+.workspace-sidedock-vault-profile { border-top: 0; }
+.workspace-ribbon { border-right: 0; }
+.view-header { border-bottom: 0; }
+.status-bar { display: none; }
+.workspace-leaf-resize-handle { border-color: transparent; }
+.mod-left-split > .workspace-leaf-resize-handle, .mod-right-split > .workspace-leaf-resize-handle { border-color: var(--divider-color); }
+.metadata-container { --metadata-label-font-size: 13px; --metadata-input-font-size: 13px; }

@@ -1,0 +1,9 @@
+{
+  "id": "research",
+  "name": "Research",
+  "version": "1.0.0",
+  "minAppVersion": "1.8.0",
+  "description": "Turns this vault into a reading room: papers with their explanations, concepts and animations on one page, and Claude beside them.",
+  "author": "Research vault",
+  "isDesktopOnly": true
+}
